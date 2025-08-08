@@ -1,0 +1,105 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #222;
+  text-align: center;
+  padding: 40px 20px;
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+#language-selector {
+  padding: 6px 12px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+#challenge-box {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  min-width: 300px;
+  max-width: 500px;
+  margin-bottom: 25px;
+  transition: background-color 0.3s;
+  text-align: start;
+}
+
+button {
+  background-color: #4a76a8;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin: 10px 5px 0 5px;
+  display: inline-block;
+}
+
+button:hover {
+  background-color: #3a5f8a;
+}
+
+.dark-mode {
+  background-color: #1e1e1e;
+  color: #eee;
+}
+
+.dark-mode #challenge-box {
+  background-color: #2e2e2e;
+}
+
+#streak {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #4caf50;
+}
+
+#toggle-dark {
+  margin-top: 20px;
+  background-color: #333;
+}
+
+#toggle-dark:hover {
+  background-color: #222;
+}
+
+/* Visually hidden class for accessibility */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+/* RTL support */
+body[dir="rtl"] {
+  text-align: right;
+}
+
+body[dir="rtl"] #challenge-box {
+  text-align: right;
+  direction: rtl;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  #challenge-box {
+    min-width: unset;
+    width: 100%;
+    padding: 15px;
+  }
+  button {
+    width: 90%;
+    font-size: 15px;
+    padding: 10px 0;

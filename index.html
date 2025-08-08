@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Challenge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 id="title">🔥 Your Daily Challenge</h1>
+
+  <label for="language-selector" class="visually-hidden">Select Language</label>
+  <select id="language-selector">
+    <option value="en" lang="en">English</option>
+    <option value="ar" lang="ar">العربية</option>
+    <option value="ru" lang="ru">Русский</option>
+  </select>
+
+  <main>
+    <div id="challenge-box">
+      <p id="challenge-text">Click the button to get today's challenge!</p>
+      <div id="streak"></div>
+    </div>
+
+    <button id="show-challenge" aria-label="Show today's challenge">🎯 Show Challenge</button>
+    <br />
+    <button id="toggle-dark" aria-label="Toggle dark mode">🌓 Toggle Dark Mode</button>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
